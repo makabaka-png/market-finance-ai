@@ -4,3 +4,7 @@ data/*.db-wal
 node_modules/
 .DS_Store
 *.log
+
+MarketFinance-AI/
+MarketFinance-AI.zip
+data/server.err
