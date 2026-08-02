@@ -1,0 +1,14 @@
+{
+  "name": "market-finance-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "市场营销管理 AI - 内部财务场景 MVP",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
